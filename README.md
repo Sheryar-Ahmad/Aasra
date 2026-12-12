@@ -16,7 +16,7 @@ A clean, privacy-first, voluntary blood donation web application built with **Re
 | **Assignment** | Assignment-3 [CLO-3, C2: Applying] |
 | **Class** | BSE-5B |
 | **Instructor** | Bushra Mushtaq |
-| **Date** | 10th December 2026 |
+| **Date** | 15th December 2026 |
 | **Repository** | [github.com/Sheryar-Ahmad/Aasra](https://github.com/Sheryar-Ahmad/Aasra) |
 
 ---
