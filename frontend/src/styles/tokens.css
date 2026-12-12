@@ -1,0 +1,57 @@
+:root {
+  /* Color Palette (SRS 6.2) */
+  --color-deep-crimson: #A52D3A;
+  --color-warm-ivory: #F7F5F0;
+  --color-forest-green: #243A35;
+  --color-soft-stone: #D9D5CC;
+  --color-white: #FFFFFF;
+  --color-charcoal: #292929;
+  --color-muted-grey: #77736D;
+  --color-pending-amber: #A9782B;
+
+  /* Derived Tints (SRS 6.13) */
+  --color-crimson-tint: #F3E3E4;
+  --color-green-tint: #E2E9E6;
+  --color-amber-tint: #F4EAD5;
+  --color-stone-tint: #EEEBE4;
+  --color-card-shadow: #E9E5DD;
+
+  /* Typography - Inter (SRS 6.3) */
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  
+  --font-size-main-heading: 24px;
+  --font-weight-main-heading: 700;
+
+  --font-size-section-heading: 18px;
+  --font-weight-section-heading: 600;
+
+  --font-size-card-heading: 16px;
+  --font-weight-card-heading: 600;
+
+  --font-size-body: 14px;
+  --font-weight-body: 400;
+
+  --font-size-supporting: 12px;
+  --font-weight-supporting: 400;
+
+  --font-size-button: 15px;
+  --font-weight-button: 600;
+
+  --font-size-blood-group: 22px;
+  --font-weight-blood-group: 700;
+
+  /* Spacing System (SRS 6.4) */
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+
+  /* Border Radius (SRS 6.5) */
+  --radius-small: 8px;
+  --radius-input: 10px;
+  --radius-button: 10px;
+  --radius-card: 14px;
+  --radius-large: 18px;
+}
