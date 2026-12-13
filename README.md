@@ -3,7 +3,7 @@
 
 > **"A Little Help Can Save a Life."**
 
-A clean, privacy-first, voluntary blood donation web application built with **React** and **Vite** for **COMSATS University Islamabad (Abbottabad Campus)** — *Web Technologies (Assignment 3)*.
+A clean, privacy-first, voluntary blood donation web application built with **React** and **Vite** for **COMSATS University Islamabad (Abbottabad Campus)** *Web Technologies (Assignment 3)*.
 
 ---
 
