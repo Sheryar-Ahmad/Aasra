@@ -106,8 +106,8 @@ Aasra/
 
 | Student Name | Registration No. | Assigned Modules & Components |
 |---|---|---|
-| **Sheheryar Ahmad** | `FA24-BSE-002` | **Core Architecture, Auth & Donor Portal:** `App.jsx`, `routes.jsx`, `authContext.jsx`, `api.js`, `tokens.css`, `global.css`, `Button.jsx`, `InputField.jsx`, `SelectField.jsx`, `TopNavBar.jsx`, `LandingAndLoginPage.jsx`, `RegisterPage.jsx`, `ForgotPasswordPage.jsx`, `DonorDashboard.jsx`, `DonorProfileSetup.jsx`, `DonorRequestsPage.jsx`, `DonorHistoryPage.jsx` |
-| **Muhammad Owais** | `FA24-BSE-054` | **Recipient Portal & Request Workflow:** `BloodGroupBadge.jsx`, `StatusChip.jsx`, `EmptyState.jsx`, `LoadingSkeleton.jsx`, `ConfirmationDialog.jsx`, `FindDonorsPage.jsx`, `DonorProfileModal.jsx`, `CreateBloodRequestModal.jsx`, `MyBloodRequestsPage.jsx`, `RequestDetailModal.jsx`, `ProfilePage.jsx` |
+| **Sheheryar Ahmad** | `FA24-BSE-002` | **Core Architecture, Auth & Donor Portal:** `App.jsx`, `routes.jsx`,`api.js`,`global.css`, `Button.jsx`, `InputField.jsx`, `SelectField.jsx`, `TopNavBar.jsx`, `LandingAndLoginPage.jsx`, `RegisterPage.jsx`, `ForgotPasswordPage.jsx`, `DonorDashboard.jsx`, `DonorProfileSetup.jsx`, `DonorRequestsPage.jsx`, `DonorHistoryPage.jsx` |
+| **Muhammad Owais** | `FA24-BSE-054` | **Recipient Portal & Request Workflow:** `BloodGroupBadge.jsx`, `StatusChip.jsx`, `EmptyState.jsx`, `LoadingSkeleton.jsx`, `ConfirmationDialog.jsx`, `FindDonorsPage.jsx`, `DonorProfileModal.jsx`, `CreateBloodRequestModal.jsx`, `MyBloodRequestsPage.jsx`, `RequestDetailModal.jsx`, `tokens.css`,`ProfilePage.jsx`, `authContext.jsx`, |
 | **Muhammad Hammad** | `FA24-BSE-060` | **Admin Console, Moderation & Support:** `AdminSidebar.jsx`, `AdminDashboardPage.jsx`, `AdminReportsPage.jsx`, `AdminUsersPage.jsx`, `AdminRequestsPage.jsx`, `AdminSettingsPage.jsx`, `NotificationsPage.jsx`, `HelpPage.jsx` |
 
 ---
